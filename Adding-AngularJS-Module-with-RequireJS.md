@@ -1,11 +1,10 @@
-====== Requirejs - Angularjs Equipvalence ======
+# Requirejs - Angularjs Equipvalence
 
-===== - Angular Module dependency =====
-==== - Using Module in Angularjs ====
+## Howto Angular Module Dependency
+### Using Module in Angularjs
 **index.html**
-<code>
+`
 #index.html
-
 <html ng-app="plunker">
 
   <head>
@@ -26,10 +25,9 @@
     <my-componentx obj="obj"></my-componentx>
   </body>
 </html>
-</code>
-
+`
 Where is the MODULE NAME defined?
-<code>
+`
     1 /*!
     2  * Angular Material Design
     3  * https://github.com/angular/material
@@ -47,11 +45,10 @@ Where is the MODULE NAME defined?
    15 (function(){
    16 "use strict";
 
-</code>
-
+`
 **script.js**
 
-<code>
+`
 var app = angular.module('StarterApp', ['ngMaterial']);                   <---------- MODULE NAME ngMaterial-----------
 
 app.controller('AppCtrl', ['$scope', '$mdSidenav', function($scope, $mdSidenav){     <-------$mdXXXX defined in MODULE ngMaterial---
@@ -60,12 +57,12 @@ app.controller('AppCtrl', ['$scope', '$mdSidenav', function($scope, $mdSidenav){
   };
  
 }]);
-</code>
+`
 
-==== - Using Module with Requirejs ====
+### Using Module with Requirejs
 **index.html**
 
-<code>
+`
 #index.html
 
 <body>
@@ -73,11 +70,11 @@ app.controller('AppCtrl', ['$scope', '$mdSidenav', function($scope, $mdSidenav){
 <script src="lib/requirejs/require.js" data-main="js/main.js"></script>
 </body>
 </html>
-</code>
+`
 
 **main.js**
 
-<code>
+`
 #main.js
 require.config({
   baseUrl : '.',
@@ -122,9 +119,9 @@ require.config({
   //deps : ['../bootstrap']
 });
 
-</code>
+`
 
-<code>
+`
 #app/app.module.js
 
 var module = [
@@ -188,9 +185,9 @@ define(module, function(ng) {
 });
 
 
-</code>
+`
 
-<code>
+`
 ## controller.js
 
 define(['app/app.module'], function (app) {
@@ -202,5 +199,5 @@ define(['app/app.module'], function (app) {
     };  
   }); 
 });
-</code>
+`
 
