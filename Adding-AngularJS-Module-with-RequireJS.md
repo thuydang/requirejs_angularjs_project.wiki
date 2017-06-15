@@ -6,19 +6,18 @@
 `
     #index.html
     <html ng-app="plunker">
+    <head>
+      <meta charset="utf-8" />
+      <title>AngularJS Plunker</title>
+      <script>document.write('<base href="' + document.location + '" />');</script>
+      <link href="style.css" rel="stylesheet" />
+      <script src="https://code.angularjs.org/1.5.4/angular.js"></script>
+      <!-- By setting the version to snapshot (available for all modules), you can test with the latest master version -->
+      <script src="assets/libs/angular-material/angular-material.min"></script>  <---------- library file------------
+      <script src="app.js"></script>
+    </head>
 
-  <head>
-    <meta charset="utf-8" />
-    <title>AngularJS Plunker</title>
-    <script>document.write('<base href="' + document.location + '" />');</script>
-    <link href="style.css" rel="stylesheet" />
-    <script src="https://code.angularjs.org/1.5.4/angular.js"></script>
-    <!-- By setting the version to snapshot (available for all modules), you can test with the latest master version -->
-    <script src="assets/libs/angular-material/angular-material.min"></script>  <---------- library file------------
-    <script src="app.js"></script>
-  </head>
-
-  <body ng-controller="MainCtrl">
+    <body ng-controller="MainCtrl">
     <button ng-click="obj = {}">Change binding</button>
     
     <my-component obj="obj"></my-component>
