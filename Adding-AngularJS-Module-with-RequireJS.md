@@ -4,8 +4,8 @@
 ### Using Module in Angularjs
 **index.html**
 `
-#index.html
-<html ng-app="plunker">
+    #index.html
+    <html ng-app="plunker">
 
   <head>
     <meta charset="utf-8" />
@@ -22,9 +22,9 @@
     <button ng-click="obj = {}">Change binding</button>
     
     <my-component obj="obj"></my-component>
-    <my-componentx obj="obj"></my-componentx>
-  </body>
-</html>
+        <my-componentx obj="obj"></my-componentx>
+      </body>
+    </html>
 `
 Where is the MODULE NAME defined?
 `
